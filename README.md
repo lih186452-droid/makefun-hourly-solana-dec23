@@ -1,6 +1,6 @@
-[![make.fun bounty](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-3554cf3e.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-3554cf3e)
-[![rank](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-3554cf3e/rank.svg?repo=lih186452-droid/makefun-hourly-solana-dec23)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-3554cf3e)
-[![reward](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-3554cf3e/reward.svg?repo=lih186452-droid/makefun-hourly-solana-dec23)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-3554cf3e)
+[![make.fun · u-anhtan7d123-hourly-solana-trading-3554cf3e](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-3554cf3e.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-3554cf3e?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-hourly-solana-trading-3554cf3e)
+[![rank](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-3554cf3e/lih186452-droid/makefun-hourly-solana-dec23/rank.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-3554cf3e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-hourly-solana-trading-3554cf3e)
+[![reward](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-3554cf3e/lih186452-droid/makefun-hourly-solana-dec23/reward.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-3554cf3e?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-hourly-solana-trading-3554cf3e)
 
 # Hourly Solana Trading Bot Dec 23
 
